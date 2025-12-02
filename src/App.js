@@ -4,6 +4,9 @@ import MiPrimerEstado from './components/MiPrimerEstado';
 import MiPrimerEstadoEjercicio from './components/MiPrimerEstadoEjercicio';
 import CajaInteractiva from './components/CajaInteractiva';
 import OtroEstado from './components/OtroEstado';
+import UnEstadoMas from './components/UnEstadoMas';
+
+
 
 function App() {
   return (
@@ -13,6 +16,7 @@ function App() {
         <h1>El estado en React: Hook-State</h1>
         {/* <MiPrimerEstado/> */}
         {/* <MiPrimerEstadoEjercicio/> */}
+        <UnEstadoMas/>
         <OtroEstado/> 
         <CajaInteractiva/>
       </header>
